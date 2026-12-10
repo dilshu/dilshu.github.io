@@ -4,176 +4,653 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Dilshad C | Portfolio</title>
+    <title>Mohammed Dilshad C | IT, Cloud, ERPNext &amp; Web Solutions — Dubai, UAE</title>
+    <meta name="description" content="Tech-first portfolio of Mohammed Dilshad C in Dubai, UAE — ERPNext v16/Frappe, Self-Hosted Cloud (Docker, OCI, Linux), Web Development, Automation &amp; UAE Operations.">
+    <meta name="theme-color" content="#1E2B2E">
+    <link rel="canonical" href="https://dilshu.mdchub.org/">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E2B2E'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%234ED1A5' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%234ED1A5'%3EMD%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohammed Dilshad C | IT, Self-Hosted Cloud &amp; ERPNext Portfolio">
+    <meta property="og:description" content="IT, Cloud Infrastructure, ERPNext v16, Web Development, and UAE Operations &amp; Logistics experience based in Dubai, UAE.">
+    <meta property="og:image" content="https://dilshu.mdchub.org/images.jpg">
+    <meta property="og:url" content="https://dilshu.mdchub.org/">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <script src="https://dilshu.github.io/g-menu/global-menu.js" defer></script>
 </head>
 
-<body data-bs-spy="scroll" data-bs-target=".navbar">
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-    
-
-    <div id="menu-dialog"></div>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
+    <nav class="navbar" id="navbar" aria-label="Primary Navigation">
+        <div class="container nav-container">
+            <div class="nav-brand-group">
+                <div id="menu-dialog"></div>
+                <a class="brand-logo" href="#home">
+                    <span class="brand-mark">MD</span>
+                    <span class="brand-text">Mohammed Dilshad C</span>
+                </a>
             </div>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#certifications">Certifications</a></li>
+                <li><a class="nav-link" href="#experience">Experience</a></li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link nav-cta" href="#contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
 
-    <header id="home" class="hero-section">
-        <div class="container text-center">
-            <h1 class="display-2 fw-bold mb-3">Mohammed Dilshad C</h1>
-            <p class="lead mb-4">Professional Driver & Sales Specialist | Tech Enthusiast</p>
-            <div class="d-flex justify-content-center gap-3">
-                <a href="tel:+971551618462" class="btn btn-primary btn-lg">Call Me</a>
-                <a href="#contact" class="btn btn-outline-light btn-lg">Get in Touch</a>
-            </div>
-        </div>
-    </header>
-
-    <section id="about" class="section-padding">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 mb-4 mb-lg-0 text-center">
-                    <img src="./images.jpg" class="img-fluid rounded-4 shadow-lg profile-img" alt="Mohammed Dilshad">
+    <main id="main-content">
+        <!-- 1. Hero Section -->
+        <header id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Dubai, UAE &bull; IT, Cloud &amp; ERPNext Specialist
+                    </div>
+                    <h1 class="hero-title">
+                        Building Reliable <span class="text-accent">Self-Hosted Cloud</span>, ERPNext &amp; Web Solutions
+                    </h1>
+                    <p class="hero-subtitle">
+                        I am <strong>Mohammed Dilshad C</strong>, a Dubai-based technologist specializing in
+                        <strong>ERPNext v16 / Frappe</strong>, <strong>Docker &amp; Linux infrastructure</strong>,
+                        <strong>Oracle Cloud (OCI)</strong>, workflow automation, and responsive web development —
+                        backed by 4+ years of dependable UAE operations and B2B sales execution.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-layer-group" aria-hidden="true"></i>
+                            View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            Contact Me
+                        </a>
+                    </div>
+                    <div class="hero-quick-links" aria-label="Direct links">
+                        <a href="mailto:info@mdchub.org"><i class="fas fa-envelope" aria-hidden="true"></i> info@mdchub.org</a>
+                        <a href="tel:+971551618462"><i class="fas fa-phone" aria-hidden="true"></i> +971 55 161 8462</a>
+                        <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/dilshu" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                    </div>
                 </div>
-                <div class="col-lg-7">
-                    <h2 class="fw-bold mb-4">About Me</h2>
-                    <p>Experienced Driver and Sales Professional with over 4 years of expertise in the UAE logistics and retail sector.
-                         Possessing a valid UAE LMV Manual License , I am skilled in navigating diverse routes and ensuring efficient product distribution.
-                         Beyond driving, I have a strong technical background in hardware and software installation, including certifications in Python and Data Analytics.
-                         This unique blend of practical driving experience and technical proficiency makes me a highly adaptable and efficient candidate for modern delivery and logistics roles.</p>
-                    <div class="row mt-4">
-                        <div class="col-sm-6 mb-3">
-                            <div class="skill-item"><i class="fas fa-check-circle me-2 text-primary"></i>UAE LMV Manual
-                                License</div>
+
+                <div class="hero-visual">
+                    <div class="profile-frame">
+                        <img src="./images.jpg" alt="Mohammed Dilshad C" class="profile-img" width="360" height="360">
+                        <div class="profile-caption">
+                            <span class="caption-label">Tech + Operations</span>
+                            <span class="caption-meta">mdchub.org &bull; Dubai, UAE</span>
                         </div>
-                        <div class="col-sm-6 mb-3">
-                            <div class="skill-item"><i class="fas fa-check-circle me-2 text-primary"></i>Sales &
-                                Marketing</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 2. Core Skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Capabilities</span>
+                    <h2 class="section-title">Core Skills</h2>
+                    <p class="section-desc">Bridging hands-on cloud administration, ERP deployments, accounting fundamentals, and UAE field operations.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-server" aria-hidden="true"></i>
                         </div>
-                        <div class="col-sm-6 mb-3">
-                            <div class="skill-item"><i class="fas fa-check-circle me-2 text-primary"></i>Customer
-                                Engagement</div>
+                        <h3>Cloud, ERP &amp; Web Tech</h3>
+                        <ul class="tag-list">
+                            <li>ERPNext v16 / Frappe</li>
+                            <li>Docker</li>
+                            <li>Linux</li>
+                            <li>Oracle Cloud (OCI)</li>
+                            <li>HTML / CSS / JS</li>
+                            <li>Python Basics</li>
+                            <li>Cloudflare DNS &amp; SSL</li>
+                            <li>Git &amp; GitHub Actions</li>
+                            <li>Nextcloud</li>
+                            <li>n8n</li>
+                            <li>Brevo SMTP</li>
+                        </ul>
+                    </article>
+
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line" aria-hidden="true"></i>
                         </div>
-                        <div class="col-sm-6 mb-3">
-                            <div class="skill-item"><i class="fas fa-check-circle me-2 text-primary"></i>Static
-                                Web Development</div>
+                        <h3>Accounting, Data &amp; IT Support</h3>
+                        <ul class="tag-list">
+                            <li>Tally Prime</li>
+                            <li>Manual Accounting</li>
+                            <li>Data Analytics</li>
+                            <li>Predictive Modeling (Python)</li>
+                            <li>Hardware &amp; OS Setup</li>
+                            <li>Digital Marketing Basics</li>
+                            <li>Google Workspace / MS Office</li>
+                        </ul>
+                    </article>
+
+                    <article class="card skill-card">
+                        <div class="card-icon">
+                            <i class="fas fa-route" aria-hidden="true"></i>
                         </div>
-                        <div class="col-sm-6 mb-3">
-                            <div class="skill-item"><i class="fas fa-check-circle me-2 text-primary"></i>Data Analytics
+                        <h3>UAE Operations &amp; Sales</h3>
+                        <ul class="tag-list">
+                            <li>Valid UAE Driving License (LMV Manual)</li>
+                            <li>UAE Logistics &amp; Route Navigation</li>
+                            <li>B2B Van Sales</li>
+                            <li>Customer Relations</li>
+                        </ul>
+                        <p class="license-note">
+                            <i class="fas fa-shield-halved" aria-hidden="true"></i>
+                            Valid UAE Driving License (LMV &mdash; Manual) &bull; Available for verification upon request
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Featured Tech Projects -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Selected Work</span>
+                    <h2 class="section-title">Featured Tech Projects</h2>
+                    <p class="section-desc">Production self-hosted platforms, automation pipelines, and static web utilities.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="card project-card">
+                        <div class="project-top">
+                            <span class="project-type">Cloud &amp; ERP</span>
+                            <a href="https://mdchub.org" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Multi-Tenant ERPNext v16 Cloud Platform">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <h3>Multi-Tenant ERPNext v16 Cloud Platform</h3>
+                        <p>
+                            Self-hosted multi-tenant ERPNext v16 / Frappe environment deployed on Linux &amp; Docker with Cloudflare DNS/SSL routing and automated transactional email delivery via Brevo SMTP.
+                        </p>
+                        <ul class="tech-pills">
+                            <li>ERPNext v16</li>
+                            <li>Frappe</li>
+                            <li>Docker</li>
+                            <li>Cloudflare</li>
+                            <li>Brevo SMTP</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://mdchub.org" target="_blank" rel="noopener noreferrer" class="link-btn">
+                                Visit mdchub.org <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-top">
+                            <span class="project-type">Infrastructure &amp; Automation</span>
+                            <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Self-Hosted Automation and Cloud Stack on GitHub">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <h3>Self-Hosted Automation &amp; Cloud Stack</h3>
+                        <p>
+                            Containerized personal and business cloud stack running on Oracle Cloud (OCI) combining Nextcloud, n8n workflow automation, Telegram bots, and GitHub Actions CI/CD deployments.
+                        </p>
+                        <ul class="tech-pills">
+                            <li>Oracle Cloud (OCI)</li>
+                            <li>Docker</li>
+                            <li>Nextcloud</li>
+                            <li>n8n</li>
+                            <li>Telegram Bots</li>
+                            <li>GitHub Actions</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer" class="link-btn">
+                                View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-top">
+                            <span class="project-type">Web Utility</span>
+                            <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="View Doc Builder on GitHub">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <h3>Doc Builder &mdash; Static CV &amp; Invoice Generator</h3>
+                        <p>
+                            Lightweight client-side web tool built with pure HTML, CSS, and JavaScript to compose, preview, and print clean CVs and business invoices with zero backend dependency.
+                        </p>
+                        <ul class="tech-pills">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Print-Ready UI</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer" class="link-btn">
+                                View on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card project-card">
+                        <div class="project-top">
+                            <span class="project-type">Web Apps &amp; Commerce</span>
+                            <a href="https://dilshu.github.io/booking" target="_blank" rel="noopener noreferrer" class="project-ext" aria-label="Visit Salon Booking App">
+                                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <h3>Salon Booking App &amp; WhatsApp Product Catalog</h3>
+                        <p>
+                            Mobile-first appointment booking web app and an online WhatsApp-integrated product catalog designed for quick service scheduling and direct customer ordering.
+                        </p>
+                        <ul class="tech-pills">
+                            <li>Web App</li>
+                            <li>Mobile UX</li>
+                            <li>WhatsApp Commerce</li>
+                            <li>GitHub Pages</li>
+                        </ul>
+                        <div class="project-links project-links-multi">
+                            <a href="https://dilshu.github.io/booking" target="_blank" rel="noopener noreferrer" class="link-btn">
+                                Salon Booking App <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://store1758.store.link" target="_blank" rel="noopener noreferrer" class="link-btn">
+                                WhatsApp Catalog <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Verified Certifications -->
+        <section id="certifications" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Credentials</span>
+                    <h2 class="section-title">Verified Certifications</h2>
+                    <p class="section-desc">Click any certificate card to preview the individual verified PDF directly on this page.</p>
+                </div>
+
+                <div class="cert-group">
+                    <h3 class="cert-group-title">
+                        <i class="fas fa-microchip" aria-hidden="true"></i>
+                        Tech, AI &amp; Data
+                    </h3>
+                    <div class="certs-grid">
+                        <button type="button" class="card cert-card" data-cert-title="Predictive Modeling with Python" data-cert-issuer="Upcode Software Labs" data-cert-date="Dec 2025" data-cert-url="https://drive.google.com/file/d/1nILNpF7ZlTOpBm1Oa1gRrI03KjnNjZJB/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Dec 2025</span>
+                                <span class="cert-badge">PDF</span>
                             </div>
+                            <h4>Predictive Modeling with Python</h4>
+                            <p class="cert-issuer">Upcode Software Labs</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+
+                        <button type="button" class="card cert-card" data-cert-title="Python Programming" data-cert-issuer="Python Certification" data-cert-date="Jan 2026" data-cert-url="https://drive.google.com/file/d/17NF2RZJ8_5jsGNukBGR_Bpqzb1O8YrVB/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Jan 2026</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>Python Programming</h4>
+                            <p class="cert-issuer">Verified Course Certificate</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+
+                        <button type="button" class="card cert-card" data-cert-title="7-Day Tech Boot Camp" data-cert-issuer="Hackbit Hackers Academy" data-cert-date="Jan 2026" data-cert-url="https://drive.google.com/file/d/1mBWfCtr3lQpF7NrQZ4kS2xa98HtZMHjc/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Jan 2026</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>7-Day Tech Boot Camp</h4>
+                            <p class="cert-issuer">Hackbit Hackers Academy</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-group">
+                    <h3 class="cert-group-title">
+                        <i class="fas fa-briefcase" aria-hidden="true"></i>
+                        Accounting, Business &amp; Digital
+                    </h3>
+                    <div class="certs-grid">
+                        <button type="button" class="card cert-card" data-cert-title="Tally Prime Workshop" data-cert-issuer="Golden Wings" data-cert-date="Jan 2026" data-cert-url="https://drive.google.com/file/d/1f6_gDaMnoGaa5aWAzuvU1MiDnaCCAxE9/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Jan 2026</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>Tally Prime Workshop</h4>
+                            <p class="cert-issuer">Golden Wings</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+
+                        <button type="button" class="card cert-card" data-cert-title="Manual Accounting — Grade A+" data-cert-issuer="Multysense Edutech" data-cert-date="Nov 2025" data-cert-url="https://drive.google.com/file/d/1Sqcpxuy-STEJssxI7ICVo3a0ctonrDT2/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Nov 2025</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>Manual Accounting &mdash; Grade A+</h4>
+                            <p class="cert-issuer">Multysense Edutech</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+
+                        <button type="button" class="card cert-card" data-cert-title="Basics of Digital Marketing" data-cert-issuer="Digital Marketing Certification" data-cert-date="Jan 2026" data-cert-url="https://drive.google.com/file/d/10pzVUo8VF2wxlcfrXCS0a5lGvEf-mtq5/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Jan 2026</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>Basics of Digital Marketing</h4>
+                            <p class="cert-issuer">Verified Course Certificate</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+
+                        <button type="button" class="card cert-card" data-cert-title="Trading Module" data-cert-issuer="Hedge School of Applied Economics" data-cert-date="Dec 2025" data-cert-url="https://drive.google.com/file/d/1w2Vj8Z5xUxI8BLbDD14SBsxAxIw4wrlE/preview">
+                            <div class="cert-meta">
+                                <span class="cert-date">Dec 2025</span>
+                                <span class="cert-badge">PDF</span>
+                            </div>
+                            <h4>Trading Module</h4>
+                            <p class="cert-issuer">Hedge School of Applied Economics</p>
+                            <span class="cert-cue">
+                                <i class="fas fa-eye" aria-hidden="true"></i> View Certificate
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Professional Experience -->
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Career Track</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <p class="section-desc">Tech and cloud systems delivery alongside proven UAE driving, logistics, and sales operations.</p>
+                </div>
+
+                <div class="exp-columns">
+                    <div class="exp-block">
+                        <h3 class="exp-category">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                            IT &amp; Tech
+                        </h3>
+                        <div class="timeline">
+                            <article class="card exp-card exp-card-featured">
+                                <div class="exp-head">
+                                    <div>
+                                        <h4>Independent IT, Web &amp; ERPNext Solutions</h4>
+                                        <p class="exp-org">mdchub.org &bull; Dubai, UAE</p>
+                                    </div>
+                                    <span class="exp-date">2025 &ndash; Present</span>
+                                </div>
+                                <p class="exp-summary">
+                                    Architecting and maintaining self-hosted Linux/Docker infrastructure on Oracle Cloud, deploying multi-tenant ERPNext v16 sites, configuring Cloudflare DNS/SSL and Brevo SMTP, building n8n &amp; Telegram automations, and delivering static web tools.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="exp-block">
+                        <h3 class="exp-category">
+                            <i class="fas fa-truck" aria-hidden="true"></i>
+                            UAE Operations &amp; Sales
+                        </h3>
+                        <div class="timeline">
+                            <article class="card exp-card">
+                                <div class="exp-head">
+                                    <div>
+                                        <h4>Private / Executive Driver</h4>
+                                        <p class="exp-org">Dubai, UAE</p>
+                                    </div>
+                                    <span class="exp-date">2025 &ndash; Present</span>
+                                </div>
+                                <p class="exp-summary">
+                                    Providing punctual, discreet, and route-optimized executive transport across Dubai and the UAE while maintaining strict vehicle readiness and safety standards.
+                                </p>
+                            </article>
+
+                            <article class="card exp-card">
+                                <div class="exp-head">
+                                    <div>
+                                        <h4>Driver &amp; Sales Representative</h4>
+                                        <p class="exp-org">Tandem Trading LLC &bull; Dubai, UAE</p>
+                                    </div>
+                                    <span class="exp-date">08/2023 &ndash; 09/2025</span>
+                                </div>
+                                <p class="exp-summary">
+                                    Managed B2B delivery routes and field sales operations across the UAE, ensuring on-time order fulfillment, accurate invoicing, and strong client retention.
+                                </p>
+                            </article>
+
+                            <article class="card exp-card">
+                                <div class="exp-head">
+                                    <div>
+                                        <h4>Van Sales Representative</h4>
+                                        <p class="exp-org">Ajson Transportation LLC &bull; Dubai, UAE</p>
+                                    </div>
+                                    <span class="exp-date">12/2021 &ndash; 03/2023</span>
+                                </div>
+                                <p class="exp-summary">
+                                    Executed daily van sales, customer account servicing, and stock distribution across assigned UAE territories while upholding road safety and vehicle upkeep.
+                                </p>
+                            </article>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="experience" class="section-padding bg-darker">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-5">Professional Experience</h2>
-            <div class="timeline">
-                <div class="experience-card card p-4 mb-4">
-                    <div class="d-flex justify-content-between align-items-start flex-wrap">
-                        <div>
-                            <h4 class="text-primary">Driver & Sales</h4>
-                            <h5>Tandem Trading LLC, Dubai</h5>
+        <!-- 6. Education & Technical Training -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Academic &amp; Technical Foundation</span>
+                    <h2 class="section-title">Education &amp; Technical Training</h2>
+                </div>
+
+                <div class="edu-grid">
+                    <article class="card edu-card">
+                        <div class="card-icon">
+                            <i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
                         </div>
-                        <span class="badge bg-secondary">08/2023 - 09/2025</span>
-                    </div>
-                    <p class="mt-3">Efficiently managing sales operations and driving duties, ensuring timely product
-                        delivery and customer satisfaction.</p>
-                </div>
-                <div class="experience-card card p-4 mb-4">
-                    <div class="d-flex justify-content-between align-items-start flex-wrap">
-                        <div>
-                            <h4 class="text-primary">Vansales</h4>
-                            <h5>Ajson Transportation LLC, Dubai</h5>
+                        <h3>Hardware &amp; Software Technical Training</h3>
+                        <p class="edu-institution">Hardware Research &amp; Development Council, Thiruvananthapuram</p>
+                        <p class="edu-detail">Hands-on training in computer hardware assembly, diagnostics, OS installation, and software troubleshooting.</p>
+                    </article>
+
+                    <article class="card edu-card">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                         </div>
-                        <span class="badge bg-secondary">12/2021 - 03/2023</span>
-                    </div>
-                    <p class="mt-3">Handled van sales and marketing activities across the UAE while maintaining vehicle
-                        safety and maintenance standards.</p>
-                </div>
-
-            </div>
-        </div>
-        </div>
-    </section>
-
-    <section id="certificates" class="section-padding">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-5">Certifications & Education</h2>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="cert-card card h-100 text-center p-4">
-                        <i class="fas fa-id-card fa-3x mb-3 text-primary"></i>
-                        <h5>UAE Driving Licence</h5>
-                        <p class="small text-secondary">LMV Manual - No: 331780 </p>
-
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="cert-card card h-100 text-center p-4">
-                        <i class="fab fa-python fa-3x mb-3 text-info"></i>
-                        <h5>Predictive Modeling</h5>
-                        <p class="small text-secondary">Upcode Software Labs </p>
-                        <a href="https://certicloud.kiebot.com/certificates/c/b5577539-e70a-4e48-b02b-ba44535bdff1/pdf/"
-                            target="_blank" class="btn btn-sm btn-outline-primary mt-auto">View Online</a>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="cert-card card h-100 text-center p-4">
-                        <i class="fas fa-chart-bar fa-3x mb-3 text-success"></i>
-                        <h5>Data Analytics</h5>
-                        <p class="small text-secondary">TAXPERT | Indian Institute of Skills</p>
-
-                    </div>
+                        <h3>Higher Secondary (+2)</h3>
+                        <p class="edu-institution">P.M.S.A.H.S.S. Elankur, Kerala</p>
+                        <p class="edu-detail">Completed Higher Secondary education in Kerala, India.</p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer id="contact" class="py-5 bg-darker">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">Contact Details</h2>
-            <div class="row justify-content-center mb-4 g-3">
-                <div class="col-md-auto">
-                    <a href="tel:+971551618462" class="contact-link"><i class="fas fa-phone me-2"></i>+971 55 161 8462</a>
+        <!-- 7. Contact Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Get In Touch</span>
+                    <h2 class="section-title">Contact</h2>
+                    <p class="section-desc">Available in Dubai, UAE for IT, Cloud/ERPNext, Web Development, and Operations roles.</p>
                 </div>
-                <div class="col-md-auto">
-                    <a href="mailto:dilshu97@gmail.com" class="contact-link"><i
-                            class="fas fa-envelope me-2"></i>dilshu97@gmail.com </a>
+
+                <div class="contact-grid">
+                    <div class="card contact-info-card">
+                        <h3>Direct Channels</h3>
+                        <p class="contact-intro">Reach out directly via phone, WhatsApp, or email, or connect on LinkedIn and GitHub.</p>
+
+                        <ul class="contact-list">
+                            <li>
+                                <a href="mailto:info@mdchub.org">
+                                    <span class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span>
+                                    <span>
+                                        <small>Email</small>
+                                        <strong>info@mdchub.org</strong>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="tel:+971551618462">
+                                    <span class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></span>
+                                    <span>
+                                        <small>Phone (UAE)</small>
+                                        <strong>+971 55 161 8462</strong>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://wa.me/971551618462" target="_blank" rel="noopener noreferrer">
+                                    <span class="contact-icon"><i class="fab fa-whatsapp" aria-hidden="true"></i></span>
+                                    <span>
+                                        <small>WhatsApp</small>
+                                        <strong>Chat on WhatsApp</strong>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/dilshu" target="_blank" rel="noopener noreferrer">
+                                    <span class="contact-icon"><i class="fab fa-linkedin-in" aria-hidden="true"></i></span>
+                                    <span>
+                                        <small>LinkedIn</small>
+                                        <strong>linkedin.com/in/dilshu</strong>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer">
+                                    <span class="contact-icon"><i class="fab fa-github" aria-hidden="true"></i></span>
+                                    <span>
+                                        <small>GitHub</small>
+                                        <strong>github.com/dilshu</strong>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <p class="license-note">
+                            <i class="fas fa-id-card" aria-hidden="true"></i>
+                            Valid UAE Driving License (LMV &mdash; Manual) &bull; Available for verification upon request
+                        </p>
+                    </div>
+
+                    <div class="card contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" novalidate>
+                            <input type="hidden" name="access_key" value="09dfe897-28b2-4e64-bdb3-ecdf4a94abae">
+                            <input type="hidden" name="subject" value="New Portfolio Inquiry — dilshu.mdchub.org">
+                            <input type="checkbox" name="botcheck" class="hidden-honeypot" tabindex="-1" autocomplete="off">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Your Name</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="Mohammed / HR Manager" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Your Email</label>
+                                    <input type="email" id="contact-email" name="email" placeholder="you@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="contact-submit">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                <span>Send Message</span>
+                            </button>
+
+                            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
                 </div>
             </div>
-            <div class="social-icons mb-4">
-                <a href="https://github.com/dilshu" target="_blank" class="mx-3"><i class="fab fa-github fa-2x"></i></a>
-                <a href="https://linkedin.com/in/dilshu" target="_blank" class="mx-3"><i
-                        class="fab fa-linkedin fa-2x"></i></a>
-                <a href="https://instagram.com/mdc8497" target="_blank" class="mx-3"><i
-                        class="fab fa-instagram fa-2x"></i></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Mohammed Dilshad C. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="mailto:info@mdchub.org" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+                <a href="https://wa.me/971551618462" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/dilshu" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/dilshu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
             </div>
-            <p class="text-secondary small mt-4">&copy; 2025 Mohammed Dilshad C. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Certificate Preview Modal -->
+    <div id="cert-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <div>
+                    <h3 id="cert-modal-title">Certificate Preview</h3>
+                    <p id="cert-modal-meta" class="modal-subtitle"></p>
+                </div>
+                <div class="modal-actions">
+                    <a id="cert-open-tab" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                        <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        Open in New Tab
+                    </a>
+                    <button type="button" id="cert-modal-close" class="modal-close-btn" aria-label="Close certificate preview">
+                        <i class="fas fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <iframe id="cert-iframe" title="Certificate PDF Preview" loading="lazy" allow="autoplay"></iframe>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
-
 
 </html>
