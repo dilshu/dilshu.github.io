@@ -1,9 +1,21 @@
 document.addEventListener('DOMContentLoaded', () => {
+    initGlobalMenuOffset();
     initFooterYear();
     initNavigation();
     initCertificateModal();
     initContactForm();
 });
+
+function initGlobalMenuOffset() {
+    const syncOffset = () => {
+        const btn = document.getElementById('dilshuBtn');
+        document.body.classList.toggle('has-global-menu', Boolean(btn));
+    };
+
+    syncOffset();
+    const observer = new MutationObserver(syncOffset);
+    observer.observe(document.body, { childList: true });
+}
 
 function initFooterYear() {
     const yearEl = document.getElementById('current-year');

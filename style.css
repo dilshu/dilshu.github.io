@@ -31,6 +31,7 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--nav-height) + 16px);
+    overflow-x: clip;
 }
 
 body {
@@ -40,6 +41,7 @@ body {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
 }
 
 body.modal-open {
@@ -107,13 +109,13 @@ a {
     gap: 16px;
 }
 
-/* Reserve top-left clearance for external global-menu.js fixed launcher (#dilshuBtn) */
+/* Reserve top-left clearance only when external global-menu.js renders (#dilshuBtn) */
 .dilshu-menu-btn {
     top: 16px !important;
 }
 
 @media (max-width: 1300px) {
-    .nav-container {
+    body.has-global-menu .nav-container {
         padding-left: 58px;
     }
 }
@@ -122,6 +124,7 @@ a {
     display: flex;
     align-items: center;
     gap: 10px;
+    min-width: 0;
 }
 
 .brand-logo {
@@ -130,11 +133,13 @@ a {
     gap: 10px;
     font-weight: 700;
     letter-spacing: -0.02em;
+    min-width: 0;
 }
 
 .brand-mark {
     width: 36px;
     height: 36px;
+    flex-shrink: 0;
     border-radius: 10px;
     display: grid;
     place-items: center;
@@ -149,6 +154,9 @@ a {
 .brand-text {
     font-size: 1rem;
     color: var(--text-main);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .nav-menu {
@@ -841,6 +849,11 @@ a {
     flex-shrink: 0;
 }
 
+.contact-list a > span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
 .contact-list small {
     display: block;
     font-size: 0.75rem;
@@ -993,6 +1006,7 @@ a {
     z-index: 1;
     width: min(960px, 100%);
     height: min(88vh, 820px);
+    height: min(88dvh, 820px);
     background-color: var(--bg-surface);
     border: 1px solid var(--border-accent);
     border-radius: var(--radius-lg);
@@ -1053,6 +1067,9 @@ a {
 
 .modal-body {
     flex: 1;
+    min-height: 0;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
     background-color: #11181A;
 }
 
